@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compañía de Proyección Escénica Adagio | Danza en Santa Cruz, Guanacaste</title>
+  <meta name="description" content="Compañía de Danza y Proyección Escénica Adagio: formación artística y espectáculos. Cultura, salud y valores para la juventud costarricense.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Títulos -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Abril+Fatface&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Subtítulos -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;600;700;800&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Párrafos -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Acentos -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Pacifico&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Ir al inicio">
+        <img class="brand-logo" src="img/Logo/Round_Adagio .png" alt="Logo Adagio" referrerpolicy="no-referrer">
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a class="nav-link" href="#services">Servicios</a>
+        <a class="nav-link" href="#gallery">Galería</a>
+        <a class="nav-link" href="#about">Sobre nosotros</a>
+        <a class="nav-link" href="#enroll">Matrícula</a>
+        <a class="nav-link" href="#bookings">Contrataciones</a>
+        <a class="btn btn-primary btn-small ripple" href="#contact">Contacto</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <span class="nav-underline" aria-hidden="true"></span>
+  </header>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Hero con imagen de fondo y velo negro -->
+  <section
+    class="hero parallax"
+    id="home"
+    aria-label="Hero Adagio"
+    style="--hero-bg:url('https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/482227708_961888322768577_6646131512146855198_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=4hMAtpcu0IMQ7kNvwF22azp&_nc_oc=AdnR5PIfGqDI07xnR3wXuInugqtJxIKuaAB3ijGmg683daIt71d7_LosUYXvHtgpQYs&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=3TfUOWym49LZYLYLSYUEpQ&oh=00_AfZCWqacdBDma7mq5zSkeYj2y0OGeeJgrZyRHRkfmc2GLA&oe=68CE93BD');"
+  >
+    <div class="container hero-inner reveal">
+      <div class="hero-copy">
+        <h1 class="title-display"><span>Compañía Adagio</span><br>Danza que transforma vidas</h1>
+        <p>Proyecto social fundado en 2016 que incentiva el aprecio de la danza como arte y forma de vida. Formación y espectáculos con impacto cultural y humano en Santa Cruz, Guanacaste. </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary ripple" href="#enroll">Matricúlate</a>
+          <a class="btn btn-outline ripple" href="#bookings">Contrata un show</a>
+        </div>
+        <div class="hero-slogan accent-script">Cultura • Salud • Valores</div>
+      </div>
+
+      <div class="hero-badge floaty">
+        <div class="badge">
+          <span class="badge-title">Desde 2016</span>
+          <span class="badge-sub">Cultura • Salud • Valores</span>
+        </div>
+      </div>
+    </div>
+    <!-- partículas -->
+    <div class="particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Servicios</h2>
+        <p class="subtitle">Formación artística para niñez y juventud + shows escénicos de alto impacto.</p>
+      </header>
+
+      <div class="grid services">
+        <article class="card service-card reveal-up">
+          <div class="card-media" style="background-image:url('img/Formacion/Formacion-Link5.jpg')"></div>
+          <div class="card-body">
+            <h3>Formación Artística en Danza</h3>
+            <p>Espacio de enseñanza y desarrollo artístico para niños y jóvenes. Disciplina, creatividad y expresión corporal, con valores y trabajo en equipo.</p>
+            <div class="meta">
+              <span>Niñez y juventud</span>
+              <span> $50/mes</span>
+            </div>
+            <div class="actions">
+              <button class="btn btn-secondary ripple" data-open="modal-formacion">Detalles</button>
+              <a class="btn btn-primary ripple" href="#enroll">Matricular</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card reveal-up delay-1">
+          <div class="card-media" style="background-image:url('img/Formacion/Show1.jpg')"></div>
+          <div class="card-body">
+            <h3>Shows / Espectáculos</h3>
+            <p>Paquetes temáticos: urbano, latino, folklor, fantasía, Broadway y multicultural.</p>
+            <div class="meta">
+              <span>Desde</span>
+              <span> $750</span>
+            </div>
+            <div class="actions">
+              <button class="btn btn-secondary ripple" data-open="modal-shows">Ver shows</button>
+              <a class="btn btn-primary ripple" href="#bookings">Contratar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card service-card reveal-up delay-2">
+          <div class="card-media" style="background-image:url('img/Formacion/folk1.jpg')"></div>
+          <div class="card-body">
+            <h3>Cultura & Comunidad</h3>
+            <p>Identidad, disciplina, trabajo en equipo, vocación de servicio, creatividad y belleza. </p>
+            <div class="actions">
+              <a class="btn btn-primary ripple" href="#about">Conócenos</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Galería</h2>
+        <p class="subtitle">Explora por categoría. Haz clic para ampliar.</p>
+
+        <!-- IMPORTANTE: data-target debe coincidir exactamente con el id -->
+        <div class="filters" role="tablist" aria-label="Categorías">
+          <button class="chip active" data-target="#gal-formacion" role="tab" aria-selected="true">Formación</button>
+          <button class="chip" data-target="#gal-urban">Urban Pulse</button>
+          <button class="chip" data-target="#gal-alma">Alma Latina</button>
+          <button class="chip" data-target="#gal-raices">Raíces Ticas</button>
+          <button class="chip" data-target="#gal-epica">Épica Fantasía</button>
+          <button class="chip" data-target="#gal-broadway">Broadway Lights</button>
+          <button class="chip" data-target="#gal-ritmos">Ritmos del Mundo</button>
+        </div>
+      </header>
+
+      <!-- Formación -->
+      <div class="gallery-set show reveal" id="gal-formacion" aria-label="Formación Artística">
+        <div class="gallery-grid">
+          <img alt="Formación 1" src="img/Formacion/Formacion-Link1.jpg" referrerpolicy="no-referrer">
+          <img alt="Formación 2" src="img/Formacion/Formacion-Link2.jpg" referrerpolicy="no-referrer">
+          <img alt="Formación 3" src="img/Formacion/Formacion-Link3.jpg" referrerpolicy="no-referrer">
+          <img alt="Formación 4" src="img/Formacion/Formacion-Link4.jpg" referrerpolicy="no-referrer">
+          <img alt="Formación 5" src="img/Formacion/Formacion-Link5.jpg" referrerpolicy="no-referrer">
+          <img alt="Formación 6" src="img/Formacion/Formacion-Link6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- Urban -->
+      <div class="gallery-set reveal" id="gal-urban" aria-label="Urban Pulse">
+        <div class="gallery-grid">
+          <img alt="Urban 1" src="img/Urban Pulse/Imagen 1.jpg" referrerpolicy="no-referrer">
+          <img alt="Urban 2" src="img/Urban Pulse/Imagen 2.jpg" referrerpolicy="no-referrer">
+          <img alt="Urban 3" src="img/Urban Pulse/Imagen 3.jpg" referrerpolicy="no-referrer">
+          <img alt="Urban 4" src="img/Urban Pulse/Imagen 4.jpg" referrerpolicy="no-referrer">
+          <img alt="Urban 5" src="img/Urban Pulse/Imagen 5.jpg" referrerpolicy="no-referrer">
+          <img alt="Urban 6" src="img/Urban Pulse/Imagen 6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- Alma -->
+      <div class="gallery-set reveal" id="gal-alma" aria-label="Alma Latina">
+        <div class="gallery-grid">
+          <img alt="Alma 1" src="img/Alma Latina/img1.jpg" referrerpolicy="no-referrer">
+          <img alt="Alma 2" src="img/Alma Latina/img2.jpg" referrerpolicy="no-referrer">
+          <img alt="Alma 3" src="img/Alma Latina/img3.jpg" referrerpolicy="no-referrer">
+          <img alt="Alma 4" src="img/Alma Latina/img4.jpg" referrerpolicy="no-referrer">
+          <img alt="Alma 5" src="img/Alma Latina/img5.jpg" referrerpolicy="no-referrer">
+          <img alt="Alma 6" src="img/Alma Latina/img6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- Raíces -->
+      <div class="gallery-set reveal" id="gal-raices" aria-label="Raíces Ticas">
+        <div class="gallery-grid">
+          <img alt="Raíces 1" src="img/Raices Ticas/img1.jpg" referrerpolicy="no-referrer">
+          <img alt="Raíces 2" src="img/Formacion/folk1.jpg" referrerpolicy="no-referrer">
+          <img alt="Raíces 3" src="img/Raices Ticas/img3.jpg" referrerpolicy="no-referrer">
+          <img alt="Raíces 4" src="img/Raices Ticas/img4.jpg" referrerpolicy="no-referrer">
+          <img alt="Raíces 5" src="img/Raices Ticas/img5.jpg" referrerpolicy="no-referrer">
+          <img alt="Raíces 6" src="img/Raices Ticas/img6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- Épica -->
+      <div class="gallery-set reveal" id="gal-epica" aria-label="Épica Fantasía">
+        <div class="gallery-grid">
+          <img alt="Épica 1" src="img/Epica Fantasia/Imagen 1.jpg" referrerpolicy="no-referrer">
+          <img alt="Épica 2" src="img/Epica Fantasia/Imagen 2.jpg" referrerpolicy="no-referrer">
+          <img alt="Épica 3" src="img/Epica Fantasia/Imagen 3.jpg" referrerpolicy="no-referrer">
+          <img alt="Épica 4" src="img/Epica Fantasia/Imagen 4.jpg" referrerpolicy="no-referrer">
+          <img alt="Épica 5" src="img/Epica Fantasia/Imagen 5.jpg" referrerpolicy="no-referrer">
+          <img alt="Épica 6" src="img/Epica Fantasia/Imagen 6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- Broadway -->
+      <div class="gallery-set reveal" id="gal-broadway" aria-label="Broadway Lights">
+        <div class="gallery-grid">
+          <img alt="Broadway 1" src="img/Broadway Lights/Imagen 1.jpg" referrerpolicy="no-referrer">
+          <img alt="Broadway 2" src="img/Broadway Lights/Imagen 2.jpg" referrerpolicy="no-referrer">
+          <img alt="Broadway 3" src="img/Broadway Lights/Imagen 3.jpg" referrerpolicy="no-referrer">
+          <img alt="Broadway 4" src="img/Broadway Lights/Imagen 4.jpg" referrerpolicy="no-referrer">
+          <img alt="Broadway 5" src="img/Broadway Lights/Imagen 5.jpg" referrerpolicy="no-referrer">
+          <img alt="Broadway 6" src="img/Broadway Lights/Imagen 6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- Ritmos -->
+      <div class="gallery-set reveal" id="gal-ritmos" aria-label="Ritmos del Mundo">
+        <div class="gallery-grid">
+          <img alt="Ritmos 1" src="img/Ritmos Del Mundo/img1.jpg" referrerpolicy="no-referrer">
+          <img alt="Ritmos 2" src="img/Ritmos Del Mundo/img2.jpg" referrerpolicy="no-referrer">
+          <img alt="Ritmos 3" src="img/Ritmos Del Mundo/img3.jpg" referrerpolicy="no-referrer">
+          <img alt="Ritmos 4" src="img/Ritmos Del Mundo/img4.jpg" referrerpolicy="no-referrer">
+          <img alt="Ritmos 5" src="img/Ritmos Del Mundo/img5.jpg" referrerpolicy="no-referrer">
+          <img alt="Ritmos 6" src="img/Ritmos Del Mundo/img6.jpg" referrerpolicy="no-referrer">
+        </div>
+      </div>
+
+      <!-- === Video al final de la galería (fuera de las pestañas) === -->
+      <div class="reveal" id="galeria-video-final" aria-label="Video de la compañía">
+        <div class="gallery-grid">
+          <figure class="gallery-video" data-yt="n2Hpnw11A00">
+            <button class="gallery-video__btn" aria-label="Reproducir video">
+              <!-- Miniatura oficial de YouTube -->
+              <img class="gallery-video__thumb" src="https://i.ytimg.com/vi/n2Hpnw11A00/hqdefault.jpg" alt="Video Adagio (miniatura)" referrerpolicy="no-referrer">
+              <span class="gallery-video__play">▶</span>
+            </button>
+          </figure>
+        </div>
+      </div>
+      <!-- === /Video === -->
+
+    </div>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section class="section" id="about">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Sobre nosotros</h2>
+      </header>
+
+      <div class="about">
+        <div class="about-grid">
+          <p class="reveal">
+            La Compañía de Danza y Proyección Escénica Adagio es un proyecto social humano fundado el
+            <strong>16 de agosto de 2016</strong> en Santa Cruz, Guanacaste, bajo la Dirección General de
+            <strong>Carlos Andrés Ruiz</strong> y la Dirección Ejecutiva de <strong>Karol Arianna Baltodano</strong>.
+          </p>
+
+          <div class="about-box reveal-up">
+            <h3 class="subtitle-strong">Misión</h3>
+            <p>Promover cultura, salud y valores por medio de la danza.</p>
+          </div>
+
+          <div class="about-box reveal-up delay-1">
+            <h3 class="subtitle-strong">Visión</h3>
+            <p>Ser referentes en Costa Rica en el uso de la danza como herramienta social.</p>
+          </div>
+
+          <div class="values reveal">
+            <h3 class="subtitle-strong">Valores</h3>
+            <ul class="bullets">
+              <li>Identidad, disciplina, trabajo en equipo</li>
+              <li>Vocación de servicio</li>
+              <li>Creatividad y belleza</li>
+            </ul>
+          </div>
+
+          <div class="objectives reveal">
+            <h3 class="subtitle-strong">Objetivos</h3>
+            <p>Crear un núcleo sociocultural; disfrutar y transmitir la danza; fomentar investigación y vínculos artísticos; sensibilización; autoexpresión; uso de nuevas tecnologías, y acceso a la danza desde edades tempranas. </p>
+          </div>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card reveal-up"><h4 class="subtitle-strong">Dirección</h4><p>Diagonal a la Torre de la Iglesia Católica (2da Planta), Santa Cruz, Guanacaste.</p></div>
+          <div class="contact-card reveal-up delay-1"><h4 class="subtitle-strong">Horarios</h4><p>L–V: 4:00–22:00 · D: 9:00–18:00 · Sáb: cerrado</p></div>
+          <div class="contact-card reveal-up delay-2"><h4 class="subtitle-strong">Contacto</h4><p>Teléfono: +506 6007-1826<br>Correo electronico: adagio_danzasc27@gmail.com</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Matrícula -->
+  <section class="section cta" id="enroll" aria-label="Matrícula Adagio">
+    <div class="container cta-inner">
+      <div class="cta-copy reveal">
+        <h2 class="title-section">Matricúlate</h2>
+        <p class="subtitle">Completa tus datos para iniciar tu formación artística.</p>
+      </div>
+
+      <form class="grid form reveal-up" onsubmit="return handleEnroll(event)">
+        <fieldset class="field-block">
+          <legend>Datos personales</legend>
+          <label><span>Nombre completo</span><input type="text" name="fullName" required></label>
+          <label><span>Fecha de nacimiento</span><input type="date" name="birthDate" required></label>
+          <label><span>Edad</span><input type="number" name="age" min="3" max="100" required></label>
+          <label><span>Cédula / Documento</span><input type="text" name="id" required></label>
+          <label class="span-2"><span>Dirección</span><input type="text" name="address" required></label>
+          <label><span>Teléfono / WhatsApp</span><input type="tel" name="phone" required></label>
+          <label><span>Correo electrónico</span><input type="email" name="email" required></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Responsable (si es menor de edad)</legend>
+          <label><span>Nombre del responsable</span><input type="text" name="guardian"></label>
+          <label><span>Relación</span><input type="text" name="relation"></label>
+          <label><span>Teléfono</span><input type="tel" name="guardianPhone"></label>
+          <label><span>Correo</span><input type="email" name="guardianEmail"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Datos médicos</legend>
+          <label><span>Tipo de sangre</span><input type="text" name="blood"></label>
+          <label class="span-2"><span>Alergias</span><input type="text" name="allergies"></label>
+          <label class="span-2"><span>Condiciones médicas</span><textarea name="conditions" rows="3"></textarea></label>
+          <label class="span-2"><span>Contacto de emergencia</span><input type="text" name="emergency"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Académico/Artístico</legend>
+          <label><span>Programa</span>
+            <select name="program" required>
+              <option value="">Selecciona…</option>
+              <option>Formación Artística</option>
+              <option>Danza Urbana</option>
+              <option>Folklor</option>
+            </select>
+          </label>
+          <label><span>Nivel</span>
+            <select name="level" required>
+              <option>Principiante</option>
+              <option>Intermedio</option>
+              <option>Avanzado</option>
+            </select>
+          </label>
+          <label class="span-2"><span>Experiencia previa</span><textarea name="experience" rows="2"></textarea></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Administrativo</legend>
+          <label><span>Fecha de inscripción</span><input type="date" name="enrollDate" required></label>
+          <label><span>Código de estudiante</span><input type="text" name="studentCode"></label>
+          <label><span>Forma de pago</span>
+            <select name="payMethod" required>
+              <option>Mensualidad</option><option>Trimestral</option><option>Anual</option>
+            </select>
+          </label>
+          <label><span>Estado de pago</span>
+            <select name="payStatus" required>
+              <option>Cancelado</option><option>Pendiente</option><option>Beca</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Autorizaciones</legend>
+          <label class="check"><input type="checkbox" name="imageConsent"> <span>Autorizo uso de imagen</span></label>
+          <label class="check"><input type="checkbox" name="rules" required> <span>Declaro haber leído y aceptar el reglamento</span></label>
+        </fieldset>
+
+        <button class="btn btn-primary span-2 ripple" type="submit">Enviar matrícula</button>
+        <p class="form-note span-2">* Formulario de demostración.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contrataciones -->
+  <section class="section" id="bookings" aria-label="Contrataciones de shows">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Contrata un show</h2>
+        <p class="subtitle">Cuéntanos de tu evento y te contactamos para coordinar.</p>
+      </header>
+
+      <form class="grid form reveal-up" onsubmit="return handleBooking(event)">
+        <fieldset class="field-block">
+          <legend>Datos del cliente</legend>
+          <label><span>Nombre / Razón social</span><input type="text" name="client" required></label>
+          <label><span>Cédula / Jurídica</span><input type="text" name="legalId"></label>
+          <label class="span-2"><span>Persona de contacto</span><input type="text" name="contact"></label>
+          <label><span>Teléfono</span><input type="tel" name="clientPhone" required></label>
+          <label><span>Correo</span><input type="email" name="clientEmail" required></label>
+          <label class="span-2"><span>Dirección de facturación</span><input type="text" name="billing"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Datos del evento</legend>
+          <label><span>Tipo de evento</span><input type="text" name="eventType" required></label>
+          <label><span>Nombre del evento</span><input type="text" name="eventName"></label>
+          <label><span>Fecha</span><input type="date" name="eventDate" required></label>
+          <label><span>Hora</span><input type="time" name="eventTime" required></label>
+          <label class="span-2"><span>Lugar / Dirección</span><input type="text" name="eventPlace" required></label>
+          <label><span>Duración estimada</span><input type="text" name="duration"></label>
+          <label><span>Público estimado</span><input type="number" name="audience" min="1"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Servicio requerido</legend>
+          <label class="span-2"><span>Show solicitado</span>
+            <select name="show" required>
+              <option value="">Selecciona…</option>
+              <option>Urban Pulse ($750)</option>
+              <option>Alma Latina ($750)</option>
+              <option>Raíces Ticas ($850)</option>
+              <option>Épica Fantasía ($950)</option>
+              <option>Broadway Lights ($950)</option>
+              <option>Ritmos del Mundo ($1000)</option>
+            </select>
+          </label>
+          <label><span>N° de presentaciones</span><input type="number" name="sets" min="1" value="1"></label>
+          <label class="span-2"><span>Requerimientos especiales</span><textarea name="reqs" rows="2"></textarea></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Técnico y Logística</legend>
+          <label class="span-2"><span>Espacio / Medidas</span><input type="text" name="stage"></label>
+          <label><span>Iluminación/Sonido</span><input type="text" name="tech"></label>
+          <label><span>Accesos (camerinos/estacionamiento)</span><input type="text" name="access"></label>
+          <label><span>Ensayo / Montaje previo</span><input type="text" name="rehearsal"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Administrativo y financiero</legend>
+          <label><span>Forma de pago</span><select name="pay"><option>Efectivo</option><option>Transferencia</option><option>Cheque</option><option>Depósito</option></select></label>
+          <label><span>Depósito/Adelanto</span><input type="text" name="deposit"></label>
+          <label><span>Fecha límite de pago</span><input type="date" name="deadline"></label>
+          <label><span>N° de factura</span><input type="text" name="invoice"></label>
+        </fieldset>
+
+        <button class="btn btn-primary span-2 ripple" type="submit">Solicitar cotización</button>
+        <p class="form-note span-2">* Formulario *</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="reveal">
+        <a class="brand brand-footer" href="#home" aria-label="Ir al inicio">
+          <img class="brand-logo footer-logo" alt="Logo Adagio" referrerpolicy="no-referrer"
+               src="img/Logo/Round_Adagio .png">
+        </a>
+        <p>Expresión, cultura y comunidad a través de la danza.</p>
+        <div class="social">
+          <a href="#gallery">Galería</a>
+          <a href="mailto:adagio_danzasc27@gmail.com">Email</a>
+          <a href="tel:+50660071826">Teléfono</a>
+          <!-- NUEVOS enlaces solicitados -->
+          <a href="https://www.facebook.com/adagiodpe" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/adagio_danzasc/#" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+
+      <div class="reveal delay-1">
+        <h4 class="subtitle-strong">Ubicación & Horario</h4>
+        <p>Diagonal a la Torre de la Iglesia Católica (2da Planta), Santa Cruz, Guanacaste</p>
+        <p>L–V: 4:00–22:00 · D: 9:00–18:00 · Sáb: cerrado</p>
+      </div>
+
+      <div class="reveal delay-2">
+        <h4 class="subtitle-strong">Enlaces rápidos</h4>
+        <nav class="footer-links">
+          <a href="#home">Inicio</a>
+          <a href="#about">Sobre nosotros</a>
+          <a href="#services">Servicios</a>
+          <a href="#gallery">Galería</a>
+          <a href="#enroll">Matrícula</a>
+          <a href="#bookings">Contrataciones</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Compañía Adagio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modales -->
+  <dialog class="modal" id="modal-formacion" aria-labelledby="mf-title">
+    <div class="modal-box">
+      <h3 id="mf-title" class="subtitle-strong">Formación Artística en Danza</h3>
+      <p>Un espacio para desarrollar talento y valores por medio de la danza.</p>
+      <ul class="bullets">
+        <li>Niñez y juventud</li>
+        <li>Cuota mensual: <strong>$50</strong></li>
+        <li>Santa Cruz, Guanacaste</li>
+      </ul>
+      <div class="modal-actions">
+        <button class="btn btn-secondary ripple" data-close>Volver</button>
+        <a class="btn btn-primary ripple" href="#enroll">Matricular</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="modal-shows" aria-labelledby="ms-title">
+    <div class="modal-box">
+      <h3 id="ms-title" class="subtitle-strong">Shows disponibles</h3>
+      <ul class="bullets">
+        <li>Urban Pulse – <strong>$750</strong></li>
+        <li>Alma Latina – <strong>$750</strong></li>
+        <li>Raíces Ticas – <strong>$850</strong></li>
+        <li>Épica Fantasía – <strong>$950</strong></li>
+        <li>Broadway Lights – <strong>$950</strong></li>
+        <li>Ritmos del Mundo – <strong>$1000</strong></li>
+      </ul>
+      <div class="modal-actions">
+        <button class="btn btn-secondary ripple" data-close>Volver</button>
+        <a class="btn btn-primary ripple" href="#bookings">Solicitar</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Vista de imagen ampliada">
+    <img id="lightboxImg" alt="Imagen ampliada" />
+    <button class="lightbox-close" data-lightbox-close aria-label="Cerrar">×</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
